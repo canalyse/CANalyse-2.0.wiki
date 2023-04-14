@@ -1,4 +1,5 @@
 Welcome to the CANalyse wiki!
 
-CANalyse Introduction -> Description of CANalyse 2.0
-Tool Setup -> Installation
+1. CANalyse Introduction -> Description of CANalyse 2.0
+
+2. Tool Setup -> Installation
