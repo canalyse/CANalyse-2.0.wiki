@@ -10,13 +10,13 @@ This page contains installation documentation of CANalyse 2.0
  ```
  git clone https://github.com/canalyse/CANalyse.git
  cd CANalyse
- pip3 install -r requirements.txt
+ sudo pip3 install -r requirements.txt
  ```
 
 #### Usage
  ```
  cd CANalyse/
- python3 canalyse_tool.py
+ sudo python3 canalyse_interface.py
  ```
 
 #### Troubleshooting
